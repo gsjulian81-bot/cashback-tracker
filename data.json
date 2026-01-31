@@ -1,0 +1,321 @@
+{
+  "generatedAt": "2026-01-31T06:44:49.647Z",
+  "grandTotalCashback": 133.84,
+  "grandTotalSpent": 6391.67,
+  "cards": [
+    {
+      "code": "amex",
+      "name": "American Express Gold Card",
+      "color": "#006FCF",
+      "totalCashback": 60,
+      "totalSpent": 3018.36,
+      "monthly": [
+        {
+          "month": "2025-12",
+          "cashback": 60,
+          "spent": 3018.36
+        }
+      ],
+      "daily": [
+        {
+          "date": "2025-12-01",
+          "transactions": [
+            {
+              "name": "coach 3018",
+              "spent": 717.05,
+              "cashback": 0
+            },
+            {
+              "name": "Amazon 3021",
+              "spent": 182.99,
+              "cashback": 60
+            }
+          ],
+          "totalCashback": 60,
+          "totalSpent": 900.04
+        },
+        {
+          "date": "2025-12-02",
+          "transactions": [
+            {
+              "name": "Coach 3023",
+              "spent": 1041.65,
+              "cashback": 0
+            },
+            {
+              "name": "Macy 3024",
+              "spent": 307.92,
+              "cashback": 0
+            },
+            {
+              "name": "Coach 3025",
+              "spent": 768.75,
+              "cashback": 0
+            }
+          ],
+          "totalCashback": 0,
+          "totalSpent": 2118.32
+        }
+      ]
+    },
+    {
+      "code": "gold",
+      "name": "Robinhood Gold Card",
+      "color": "#FFD700",
+      "totalCashback": 30.39,
+      "totalSpent": 1007.22,
+      "monthly": [
+        {
+          "month": "2025-12",
+          "cashback": 30.39,
+          "spent": 1007.22
+        }
+      ],
+      "daily": [
+        {
+          "date": "2025-12-04",
+          "transactions": [
+            {
+              "name": "MK 3031",
+              "spent": 228.75,
+              "cashback": 6.8625
+            },
+            {
+              "name": "MK 3032",
+              "spent": 88.5,
+              "cashback": 2.832
+            }
+          ],
+          "totalCashback": 9.69,
+          "totalSpent": 317.25
+        },
+        {
+          "date": "2025-12-06",
+          "transactions": [
+            {
+              "name": "Gilt 3033",
+              "spent": 549.98,
+              "cashback": 16.499
+            }
+          ],
+          "totalCashback": 16.5,
+          "totalSpent": 549.98
+        },
+        {
+          "date": "2025-12-08",
+          "transactions": [
+            {
+              "name": "Gilt 3036",
+              "spent": 139.99,
+              "cashback": 4.199
+            }
+          ],
+          "totalCashback": 4.2,
+          "totalSpent": 139.99
+        }
+      ]
+    },
+    {
+      "code": "apple",
+      "name": "Apple Card",
+      "color": "#000000",
+      "totalCashback": 21.08,
+      "totalSpent": 1054.06,
+      "monthly": [
+        {
+          "month": "2025-12",
+          "cashback": 21.08,
+          "spent": 1054.06
+        }
+      ],
+      "daily": [
+        {
+          "date": "2025-12-01",
+          "transactions": [
+            {
+              "name": "Movado 3020",
+              "spent": 919.8,
+              "cashback": 18.396
+            },
+            {
+              "name": "MK 3022",
+              "spent": 134.26,
+              "cashback": 2.6852
+            }
+          ],
+          "totalCashback": 21.08,
+          "totalSpent": 1054.06
+        }
+      ]
+    },
+    {
+      "code": "bofa",
+      "name": "Bank of America Credit Card",
+      "color": "#E31837",
+      "totalCashback": 10.19,
+      "totalSpent": 1019.05,
+      "monthly": [
+        {
+          "month": "2025-12",
+          "cashback": 10.19,
+          "spent": 1019.05
+        }
+      ],
+      "daily": [
+        {
+          "date": "2025-12-01",
+          "transactions": [
+            {
+              "name": "Joma 3017",
+              "spent": 212.3,
+              "cashback": 2.123
+            }
+          ],
+          "totalCashback": 2.12,
+          "totalSpent": 212.3
+        },
+        {
+          "date": "2025-12-02",
+          "transactions": [
+            {
+              "name": "Coach 3026",
+              "spent": 632.75,
+              "cashback": 6.327500000000001
+            },
+            {
+              "name": "Coach 3027",
+              "spent": 109,
+              "cashback": 1.09
+            },
+            {
+              "name": "Movado 3028",
+              "spent": 65,
+              "cashback": 0.65
+            }
+          ],
+          "totalCashback": 8.07,
+          "totalSpent": 806.75
+        }
+      ]
+    },
+    {
+      "code": "prime",
+      "name": "Amazon Prime Store Card",
+      "color": "#FF9900",
+      "totalCashback": 6.78,
+      "totalSpent": 113.05,
+      "monthly": [
+        {
+          "month": "2025-12",
+          "cashback": 6.78,
+          "spent": 113.05
+        }
+      ],
+      "daily": [
+        {
+          "date": "2025-12-06",
+          "transactions": [
+            {
+              "name": "Amazon 3034",
+              "spent": 113.05,
+              "cashback": 6.7829999999999995
+            }
+          ],
+          "totalCashback": 6.78,
+          "totalSpent": 113.05
+        }
+      ]
+    },
+    {
+      "code": "paypal",
+      "name": "PayPal World MasterCard",
+      "color": "#003087",
+      "totalCashback": 5.4,
+      "totalSpent": 179.93,
+      "monthly": [
+        {
+          "month": "2025-12",
+          "cashback": 5.4,
+          "spent": 179.93
+        }
+      ],
+      "daily": [
+        {
+          "date": "2025-12-01",
+          "transactions": [
+            {
+              "name": "NordStrom 3019",
+              "spent": 139.94,
+              "cashback": 4.1982
+            }
+          ],
+          "totalCashback": 4.2,
+          "totalSpent": 139.94
+        },
+        {
+          "date": "2025-12-07",
+          "transactions": [
+            {
+              "name": "Macy 3035",
+              "spent": 39.99,
+              "cashback": 1.1997
+            }
+          ],
+          "totalCashback": 1.2,
+          "totalSpent": 39.99
+        }
+      ]
+    }
+  ],
+  "monthlyData": [
+    {
+      "month": "2025-12",
+      "cashback": 133.85,
+      "spent": 6391.67,
+      "byCard": [
+        {
+          "code": "amex",
+          "name": "American Express Gold Card",
+          "color": "#006FCF",
+          "cashback": 60,
+          "spent": 3018.36
+        },
+        {
+          "code": "gold",
+          "name": "Robinhood Gold Card",
+          "color": "#FFD700",
+          "cashback": 30.39,
+          "spent": 1007.22
+        },
+        {
+          "code": "apple",
+          "name": "Apple Card",
+          "color": "#000000",
+          "cashback": 21.08,
+          "spent": 1054.06
+        },
+        {
+          "code": "bofa",
+          "name": "Bank of America Credit Card",
+          "color": "#E31837",
+          "cashback": 10.19,
+          "spent": 1019.05
+        },
+        {
+          "code": "prime",
+          "name": "Amazon Prime Store Card",
+          "color": "#FF9900",
+          "cashback": 6.78,
+          "spent": 113.05
+        },
+        {
+          "code": "paypal",
+          "name": "PayPal World MasterCard",
+          "color": "#003087",
+          "cashback": 5.4,
+          "spent": 179.93
+        }
+      ]
+    }
+  ]
+}

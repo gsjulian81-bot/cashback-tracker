@@ -1,0 +1,15 @@
+{
+  "name": "cashback-tracker",
+  "version": "1.0.0",
+  "description": "Credit Card Cashback Performance Tracker",
+  "scripts": {
+    "update": "node export-data.js",
+    "deploy": "node export-data.js && git add -A && git commit -m 'Update data' && git push"
+  },
+  "keywords": ["cashback", "credit-card", "tracker"],
+  "author": "Nay",
+  "license": "MIT",
+  "devDependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
